@@ -1,0 +1,3 @@
+# This file ensures the data directory is tracked by Git
+# Users should place their documents in this directory
+# The .gitkeep file can be deleted once documents are added
