@@ -174,12 +174,8 @@ cython_debug/
 docker-compose.override.yml
 
 # Project-specific directories
-data/vector_database/
-data/raw_data/
-data/*.txt
-data/*.pdf
-data/*.doc
-data/*.docx
+data/**/*
+!data/**/.gitkeep
 chat_history/
 logging/
 *.log
